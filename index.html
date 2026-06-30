@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AESTHEMED — Ваш надёжный партнёр в эстетической медицине</title>
+<meta name="description" content="Aesthemed — эксклюзивная дистрибуция медицинских изделий и препаратов для косметологов. На рынке с 2022 года.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#46443e;
+  --ink-soft:#2a2825;
+  --stone:#9c9a93;
+  --stone-light:#c8c5bc;
+  --cream:#f7f4ee;
+  --cream-2:#efeae0;
+  --gold:#b08e5f;
+  --gold-light:#d8c39d;
+  --line:#dfdacd;
+  --line-dark:rgba(255,255,255,.14);
+  --white:#ffffff;
+  --shadow: 0 18px 40px -22px rgba(28,27,25,.35);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink-soft);
+  font-family:'Manrope',sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.serif{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  letter-spacing:.01em;
+  margin:0;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+input{font-family:inherit;}
+.eyebrow{
+  font-family:'Manrope',sans-serif;
+  font-size:11px;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:var(--gold);
+}
+.wrap{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 28px;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:14px 28px;
+  border-radius:2px;
+  font-size:13px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  font-weight:700;
+  border:1px solid transparent;
+  transition:all .25s ease;
+  white-space:nowrap;
+}
+.btn-gold{
+  background:var(--gold);
+  color:#fff;
+}
+.btn-gold:hover{background:var(--gold-light);}
+.btn-outline-light{
+  border-color:rgba(255,255,255,.45);
+  color:var(--white);
+}
+.btn-outline-light:hover{
+  border-color:#fff;
+  background:rgba(255,255,255,.08);
+}
+.btn-outline-dark{
+  border:1px solid var(--ink-soft);
+  color:var(--ink-soft);
+  background:transparent;
+}
+.btn-outline-dark:hover{background:var(--ink-soft);color:#fff;}
+
+/* ===== fade-in (hero wow effect) ===== */
+.fade-up{
+  opacity:0;
+  transform:translateY(22px);
+  animation:fadeUp .9s ease forwards;
+}
+@keyframes fadeUp{
+  to{opacity:1; transform:translateY(0);}
+}
+@media (prefers-reduced-motion: reduce){
+  .fade-up{animation:none; opacity:1; transform:none;}
+  html{scroll-behavior:auto;}
+}
+
+/* ===== header ===== */
+header{
+  position:fixed;
+  top:0;left:0;right:0;
+  z-index:200;
+  background:rgba(70,68,62,.55);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:78px;
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 28px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#fff;
+}
+.logo .wordmark{
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;
+  letter-spacing:.18em;
+  font-weight:500;
+}
+nav.main-nav{
+  display:flex;
+  gap:34px;
+}
+nav.main-nav a{
+  color:rgba(255,255,255,.85);
+  font-size:12px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  font-weight:600;
+  transition:color .2s;
+}
+nav.main-nav a:hover{color:#fff;}
+.header-right{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+.icon-link{
+  width:36px;height:36px;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid rgba(255,255,255,.32);
+  border-radius:50%;
+  color:#fff;
+  transition:all .2s;
+}
+.icon-link:hover{border-color:#fff;background:rgba(255,255,255,.1);}
+.wa-pill{
+  display:flex;align-items:center;gap:8px;
+  padding:9px 18px;
+  border:1px solid rgba(255,255,255,.42);
+  border-radius:30px;
+  color:#fff;
+  font-size:12px;
+  letter-spacing:.06em;
+  font-weight:600;
+  transition:all .2s;
+}
+.wa-pill:hover{background:#fff;color:var(--ink-soft);}
+@media (max-width:880px){
+  nav.main-nav{display:none;}
+  .wa-pill span{display:none;}
+  .wa-pill{padding:9px;border-radius:50%;}
+}
+
+/* ===== hero (Block 2) ===== */
+.hero{
+  position:relative;
+  min-height:100vh;
+  background:radial-gradient(120% 90% at 50% 0%, #56544d 0%, var(--ink) 55%, #38362f 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  padding:140px 24px 90px;
+}
+.hero-lines{
+  position:absolute;
+  inset:0;
+  opacity:.18;
+  pointer-events:none;
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  max-width:760px;
+}
+.hero-mark{
+  width:104px;height:104px;
+  margin:0 auto 30px;
+  opacity:.92;
+}
+.hero h1{
+  color:#fff;
+  font-size:clamp(34px,5.4vw,60px);
+  line-height:1.14;
+  font-style:italic;
+  font-weight:500;
+}
+.hero .eyebrow{
+  display:block;
+  margin-bottom:18px;
+  color:var(--gold-light);
+}
+.hero p.sub{
+  color:rgba(255,255,255,.7);
+  font-size:16.5px;
+  line-height:1.7;
+  max-width:580px;
+  margin:24px auto 40px;
+}
+.hero-actions{
+  display:flex;
+  gap:16px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.scroll-cue{
+  position:absolute;
+  bottom:34px;left:50%;
+  transform:translateX(-50%);
+  color:rgba(255,255,255,.45);
+  font-size:11px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+}
+.scroll-cue .line{width:1px;height:34px;background:linear-gradient(rgba(255,255,255,.6),transparent);}
+
+/* ===== catalog (Block 3) ===== */
+.catalog{
+  background:var(--cream-2);
+  padding:100px 0 100px;
+}
+.catalog-head{
+  text-align:center;
+  margin-bottom:46px;
+}
+.catalog-head h2{
+  font-size:clamp(28px,3.4vw,40px);
+  font-style:italic;
+  margin:14px 0 12px;
+}
+.catalog-head p{
+  color:#7a756a;
+  font-size:14.5px;
+  max-width:520px;
+  margin:0 auto;
+}
+.tabs{
+  position:sticky;
+  top:78px;
+  z-index:50;
+  background:var(--cream-2);
+  padding:18px 0;
+  margin-bottom:36px;
+  display:flex;
+  gap:10px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  border-bottom:1px solid var(--line);
+}
+.tabs::-webkit-scrollbar{display:none;}
+.tab-btn{
+  flex:none;
+  padding:10px 20px;
+  border:1px solid var(--line);
+  border-radius:30px;
+  font-size:12.5px;
+  letter-spacing:.04em;
+  font-weight:600;
+  color:#5c574e;
+  background:#fff;
+  transition:all .2s;
+}
+.tab-btn.active,
+.tab-btn:hover{
+  background:var(--ink-soft);
+  border-color:var(--ink-soft);
+  color:#fff;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:620px){.grid{grid-template-columns:1fr;}}
+
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  padding:0 0 22px;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 1px 0 rgba(0,0,0,0);
+  transition:box-shadow .25s, transform .25s, border-color .25s;
+  position:relative;
+  animation:fadeUp .5s ease both;
+  overflow:hidden;
+}
+.card:hover{
+  box-shadow:var(--shadow);
+  transform:translateY(-4px);
+  border-color:var(--gold-light);
+}
+.card-media{
+  width:100%;
+  aspect-ratio:1/1;
+  overflow:hidden;
+  background:#f3f0e9;
+  border-bottom:1px solid var(--line);
+}
+.card-media img{
+  width:100%;height:100%;
+  object-fit:cover;
+  object-position:center;
+  transition:transform .6s ease;
+}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-body{
+  padding:22px 24px 0;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.card .cat-tag{font-size:10.5px;}
+.card h3{
+  font-size:23px;
+  margin:10px 0 8px;
+  line-height:1.2;
+}
+.card .desc{
+  font-size:13px;
+  color:#7d786d;
+  line-height:1.65;
+  flex:1;
+  margin-bottom:18px;
+  display:-webkit-box;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.card .meta{
+  font-size:11.5px;
+  color:var(--stone);
+  margin-bottom:14px;
+  letter-spacing:.02em;
+}
+.price-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-top:1px solid var(--line);
+  padding-top:16px;
+  margin-top:auto;
+  gap:10px;
+}
+.price{
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;
+  color:var(--gold);
+  font-weight:600;
+}
+select.variant-select{
+  margin-bottom:14px;
+  width:100%;
+  padding:9px 10px;
+  border:1px solid var(--line);
+  background:#fcfaf6;
+  font-size:12.5px;
+  color:var(--ink-soft);
+  font-family:inherit;
+}
+.order-btn{
+  padding:10px 16px;
+  font-size:11.5px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  font-weight:700;
+  border:1px solid var(--ink-soft);
+  color:var(--ink-soft);
+  background:transparent;
+  border-radius:2px;
+  white-space:nowrap;
+  transition:all .2s;
+}
+.order-btn:hover{background:var(--ink-soft);color:#fff;}
+
+/* ===== advantages (Block 5) ===== */
+.advantages{
+  background:var(--cream);
+  padding:70px 0;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.adv-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+.adv-item{
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+}
+.adv-icon{
+  width:46px;height:46px;
+  flex:none;
+  border-radius:50%;
+  border:1px solid var(--gold-light);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--gold);
+}
+.adv-item h4{
+  font-family:'Manrope',sans-serif;
+  font-size:14px;
+  font-weight:700;
+  margin-bottom:6px;
+  color:var(--ink-soft);
+}
+.adv-item p{
+  font-size:13px;
+  color:#7a756a;
+  line-height:1.6;
+  margin:0;
+}
+@media (max-width:860px){.adv-grid{grid-template-columns:1fr;gap:30px;}}
+
+/* ===== footer (Block 6) ===== */
+footer{
+  background:var(--ink-soft);
+  color:rgba(255,255,255,.75);
+  padding:60px 0 28px;
+}
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:30px;
+  padding-bottom:30px;
+}
+.footer-brand .wordmark{
+  font-family:'Cormorant Garamond',serif;
+  font-size:24px;
+  letter-spacing:.18em;
+  color:#fff;
+}
+.footer-contacts{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  align-items:flex-start;
+}
+.footer-contacts a{
+  font-size:14.5px;
+  color:rgba(255,255,255,.85);
+}
+.footer-contacts a:hover{color:#fff;}
+.footer-social{
+  display:flex;
+  gap:12px;
+}
+.footer-bottom{
+  border-top:1px solid var(--line-dark);
+  padding-top:22px;
+  font-size:11.5px;
+  color:rgba(255,255,255,.42);
+  line-height:1.7;
+}
+@media (max-width:700px){.footer-top{flex-direction:column;}}
+
+/* ===== order modal (Block 4) ===== */
+.modal-overlay{
+  position:fixed;inset:0;
+  background:rgba(30,28,25,.55);
+  display:flex;align-items:center;justify-content:center;
+  padding:20px;
+  z-index:300;
+  opacity:0;pointer-events:none;
+  transition:opacity .25s;
+}
+.modal-overlay.show{opacity:1;pointer-events:auto;}
+.order-modal{
+  background:var(--cream);
+  max-width:420px;width:100%;
+  padding:36px 32px 32px;
+  position:relative;
+  transform:translateY(16px) scale(.98);
+  opacity:0;
+  transition:all .3s ease;
+}
+.modal-overlay.show .order-modal{transform:translateY(0) scale(1);opacity:1;}
+.modal-close{
+  position:absolute;top:18px;right:18px;
+  width:30px;height:30px;border-radius:50%;
+  border:1px solid var(--line);
+  background:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;color:var(--ink-soft);
+}
+.order-modal h3{
+  font-size:25px;
+  margin:10px 0 4px;
+  line-height:1.25;
+}
+.modal-price{
+  font-family:'Cormorant Garamond',serif;
+  font-size:24px;
+  color:var(--gold);
+  font-weight:600;
+  margin-bottom:22px;
+}
+#orderForm label{
+  display:block;
+  font-size:11.5px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:var(--stone);
+  margin-bottom:18px;
+}
+#orderForm input{
+  display:block;
+  width:100%;
+  margin-top:8px;
+  padding:12px 14px;
+  border:1px solid var(--line);
+  background:#fff;
+  font-size:14.5px;
+  color:var(--ink-soft);
+}
+#orderForm input:focus{outline:2px solid var(--gold-light); outline-offset:1px;}
+.modal-note{
+  font-size:11.5px;
+  color:var(--stone);
+  text-align:center;
+  margin-top:16px;
+  line-height:1.6;
+}
+
+/* ===== toast ===== */
+.toast{
+  position:fixed;
+  bottom:26px;left:50%;
+  transform:translateX(-50%) translateY(20px);
+  background:var(--ink-soft);
+  color:#fff;
+  padding:13px 26px;
+  font-size:13px;
+  border-radius:30px;
+  opacity:0;
+  pointer-events:none;
+  transition:all .3s;
+  z-index:400;
+  letter-spacing:.02em;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <svg width="34" height="34" viewBox="0 0 100 100" fill="none">
+        <circle cx="50" cy="50" r="47" stroke="white" stroke-width="1.2"/>
+        <g stroke="white" stroke-width="1" opacity=".9">
+          <path d="M10 38 Q 30 28 50 38 T 90 38" fill="none"/>
+          <path d="M10 48 Q 30 36 50 48 T 90 48" fill="none"/>
+          <path d="M10 58 Q 30 44 50 58 T 90 58" fill="none"/>
+          <path d="M10 68 Q 30 52 50 68 T 90 68" fill="none"/>
+        </g>
+      </svg>
+      <span class="wordmark">AESTHEMED</span>
+    </a>
+    <nav class="main-nav">
+      <a href="#catalog">Прайс-лист</a>
+      <a href="#advantages">Преимущества</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-right">
+      <a class="icon-link" href="https://www.instagram.com/irina.aesthemed.kz/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+      </a>
+      <a class="wa-pill" id="waHeaderBtn" href="#" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.4 2 12c0 1.9.5 3.6 1.5 5.2L2 22l4.9-1.5C8.4 21.5 10.1 22 12 22c5.5 0 10-4.4 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.5-4.4-1.3l-.3-.2-2.9.9.9-2.8-.2-.3C4.5 14.9 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8zm4.4-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 3.9 3.4.5.2.9.4 1.3.5.5.2 1 .1 1.3-.1.4-.2 1.2-.7 1.4-1.4.2-.7.2-1.2.1-1.4-.1-.1-.2-.2-.4-.3z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== BLOCK 2: HERO ===== -->
+<section class="hero" id="top">
+  <svg class="hero-lines" viewBox="0 0 1200 800" preserveAspectRatio="none">
+    <g stroke="#ffffff" stroke-width="1" fill="none">
+      <path d="M-50 120 Q 250 40 600 120 T 1250 120"/>
+      <path d="M-50 200 Q 250 100 600 200 T 1250 200"/>
+      <path d="M-50 280 Q 250 160 600 280 T 1250 280"/>
+      <path d="M-50 360 Q 250 220 600 360 T 1250 360"/>
+      <path d="M-50 440 Q 250 280 600 440 T 1250 440"/>
+      <path d="M-50 520 Q 250 340 600 520 T 1250 520"/>
+      <path d="M-50 600 Q 250 400 600 600 T 1250 600"/>
+      <path d="M-50 680 Q 250 460 600 680 T 1250 680"/>
+    </g>
+  </svg>
+  <div class="hero-content">
+    <svg class="hero-mark fade-up" style="animation-delay:.05s" viewBox="0 0 100 100" fill="none">
+      <circle cx="50" cy="50" r="47" stroke="white" stroke-width="1"/>
+      <g stroke="white" stroke-width=".8" opacity=".9">
+        <path d="M8 30 Q 30 18 50 30 T 92 30" fill="none"/>
+        <path d="M8 40 Q 30 26 50 40 T 92 40" fill="none"/>
+        <path d="M8 50 Q 30 34 50 50 T 92 50" fill="none"/>
+        <path d="M8 60 Q 30 42 50 60 T 92 60" fill="none"/>
+        <path d="M8 70 Q 30 50 50 70 T 92 70" fill="none"/>
+      </g>
+    </svg>
+    <span class="eyebrow fade-up" style="animation-delay:.2s">Aesthemed</span>
+    <h1 class="fade-up" style="animation-delay:.35s">Ваш надёжный партнёр<br>в эстетической медицине</h1>
+    <p class="sub fade-up" style="animation-delay:.5s">Эксклюзивная дистрибуция медицинских изделий и препаратов для косметологов. На рынке с 2022 года.</p>
+    <div class="hero-actions fade-up" style="animation-delay:.65s">
+      <a href="#catalog" class="btn btn-gold">Открыть прайс-лист</a>
+      <a href="#" id="waHeroBtn" target="_blank" rel="noopener" class="btn btn-outline-light">Написать в WhatsApp</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span class="line"></span>Листайте</div>
+</section>
+
+<!-- ===== BLOCK 3: CATALOG ===== -->
+<section class="catalog" id="catalog">
+  <div class="wrap">
+    <div class="catalog-head">
+      <span class="eyebrow">Прайс-лист</span>
+      <h2>Каталог препаратов</h2>
+      <p>Выберите категорию и оформите заказ в один клик — мы свяжемся с вами в WhatsApp для подтверждения наличия и оплаты.</p>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 5: ADVANTAGES ===== -->
+<section class="advantages" id="advantages">
+  <div class="wrap adv-grid">
+    <div class="adv-item">
+      <div class="adv-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+      <div>
+        <h4>Сертифицированные препараты</h4>
+        <p>Сертификаты FDA, CE, KFDA — гарантия качества и безопасности для каждой процедуры.</p>
+      </div>
+    </div>
+    <div class="adv-item">
+      <div class="adv-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V9l6-4 6 4v12"/><path d="M15 21V13l6-3v11"/><path d="M3 21h18"/></svg>
+      </div>
+      <div>
+        <h4>Оригинальная продукция</h4>
+        <p>Работаем напрямую с заводами-производителями в Корее, Италии и Испании.</p>
+      </div>
+    </div>
+    <div class="adv-item">
+      <div class="adv-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
+      </div>
+      <div>
+        <h4>Прямая дистрибуция</h4>
+        <p>Основаны в 2022 году. Поставляем препараты клиникам и частным специалистам по всему Казахстану.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOCK 6: FOOTER ===== -->
+<footer id="contacts">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="wordmark">AESTHEMED</span>
+      </div>
+      <div class="footer-contacts">
+        <a href="#" id="phoneLink">+7 705 813 72 60</a>
+        <a href="https://www.instagram.com/irina.aesthemed.kz/" target="_blank" rel="noopener">@irina.aesthemed.kz</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Информация предназначена только для дипломированных специалистов эстетической медицины. Казахстан, 2026 г. © Aesthemed — все права защищены.
+    </div>
+  </div>
+</footer>
+
+<!-- ===== BLOCK 4: ORDER MODAL ===== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="order-modal">
+    <button class="modal-close" id="modalClose" aria-label="Закрыть">✕</button>
+    <span class="eyebrow">Оформление заказа</span>
+    <h3 id="modalProductName">—</h3>
+    <div class="modal-price" id="modalProductPrice">—</div>
+    <form id="orderForm">
+      <label>Ваше имя
+        <input type="text" id="orderName" required placeholder="Имя">
+      </label>
+      <label>Номер телефона (WhatsApp)
+        <input type="tel" id="orderPhone" required placeholder="+7 7XX XXX XX XX">
+      </label>
+      <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;margin-top:4px;">Отправить заявку</button>
+    </form>
+    <p class="modal-note">После отправки откроется WhatsApp с готовым сообщением для нашего менеджера.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast">Заявка отправлена</div>
+
+<script>
+/* ====== CONFIG ====== */
+const WHATSAPP_NUMBER = "77058137260";
+const WA_BASE_TEXT = "Здравствуйте! Хочу уточнить наличие препаратов в Aesthemed.";
+
+document.getElementById("phoneLink").href = "tel:+" + WHATSAPP_NUMBER;
+
+/* ====== CATEGORIES (Block 3 tabs) ====== */
+const CATEGORIES = [
+  {id:"all", label:"Все товары"},
+  {id:"jalupro", label:"Jalupro (Италия)"},
+  {id:"fillers", label:"Филлеры"},
+  {id:"botox", label:"Ботулотоксины"},
+  {id:"mesolipo", label:"Мезопрепараты и Липолитики"},
+  {id:"stimulators", label:"Коллагеностимуляторы"},
+  {id:"anesthesia", label:"Анестезия и расходники"},
+];
+
+/* ====== PRODUCT DATA ====== */
+const PRODUCTS = [
+  // ===== Ботулотоксины =====
+  {id:"redtox", cat:"botox", name:"ReD Tox (Редтокс)", desc:"Высококачественный корейский ботулинический токсин типа А для коррекции мимических морщин и лечения гипергидроза. Результат заметен через 2–5 дней, эффект от 2 месяцев.",
+    variants:[{label:"100 ед.",price:16000},{label:"200 ед.",price:25000}]},
+  {id:"rentox", cat:"botox", name:"Re N Tox (Рентокс)", desc:"Южнокорейский ботулотоксин типа А премиум-класса с высокой степенью очистки. Эффект заметен на 3–7 сутки, сохраняется от 2 месяцев.",
+    variants:[{label:"100 ед.",price:16000},{label:"200 ед.",price:25000}]},
+  {id:"bienox", cat:"botox", name:"BIENOX (Биенокс)", desc:"Южнокорейский ботулинический нейропротеин типа А для коррекции умеренных и сильных морщин (межбровье, лоб, «гусиные лапки»). Производство BNC Korea, очистка 99,8%.",
+    price:25000, unit:"200 ед."},
+  {id:"nabota", cat:"botox", name:"Nabota", desc:"Высокоочищенный ботулотоксин типа А южнокорейского производства, одобрен FDA. Стойкий эффект 4–6 месяцев, чистота 98,7%.",
+    variants:[{label:"100 ед.",price:16000},{label:"200 ед.",price:25000}]},
+
+  // ===== Филлеры =====
+  {id:"novuma", cat:"fillers", name:"Novuma", desc:"Коллагеностимулирующий филлер нового поколения. Подходит для коллагеностимуляции и контурной пластики лица, шеи и рук.",
+    price:80000, unit:"1 коробка"},
+  {id:"corintha", cat:"fillers", name:"Corintha", desc:"Филлер Youth Support для поверхностных морщин. Деликатное увлажнение, коррекция периорбитальных морщин и носослёзной борозды.",
+    price:40000, unit:"1 шприц (2×1мл)"},
+  {id:"tuscan", cat:"fillers", name:"Tuscan", desc:"Филлер Youth Support для губ и периоральной зоны. Восстанавливает утраченный объём губ без гиперкоррекции.",
+    price:40000, unit:"1 шприц (2×1мл)"},
+  {id:"iona", cat:"fillers", name:"Iona", desc:"Филлер средней плотности для коррекции глубоких морщин и увеличения объёма губ. Высокая устойчивость к динамическим нагрузкам.",
+    price:40000, unit:"1 шприц (2×1мл)"},
+  {id:"dora", cat:"fillers", name:"Dora", desc:"Филлер высокой плотности для волюметрии и моделирования контуров лица — скулы, подбородок, линия челюсти.",
+    price:40000, unit:"1 шприц (2×1мл)"},
+  {id:"richesse-soft", cat:"fillers", name:"Richesse Soft Lido", desc:"Мягкий монофазный филлер для деликатной коррекции и работы в зонах с тонкой кожей. Периорбитальная область, мелкие морщины.",
+    price:13000, unit:"1 мл"},
+  {id:"richesse-deep", cat:"fillers", name:"Richesse Deep Lidocaine", desc:"Монофазный дермальный филлер высокой плотности. Носогубные складки, скулы, подбородок, губы. Стойкость 12–18 месяцев.",
+    price:13000, unit:"1 мл"},
+  {id:"richesse-implant", cat:"fillers", name:"Richesse Implant Lido", desc:"Филлер максимальной плотности для глубокой волюмизации и чёткого моделирования контуров лица — скулы, щёки, подбородок.",
+    price:13000, unit:"1 мл"},
+  {id:"lena1", cat:"fillers", name:"Lena 1 (Lenafill 1)", desc:"Южнокорейский филлер для коррекции мелких морщин и деликатных зон. Производство JETEMA. Эффект 12–18 месяцев.",
+    price:10000, unit:"1 мл"},
+  {id:"lena2", cat:"fillers", name:"Lena 2 (Lena Fill 2)", desc:"Филлер средней плотности для коррекции умеренных морщин и моделирования объёма губ. Эффект 8–12 месяцев.",
+    price:10000, unit:"1 мл"},
+  {id:"lena3", cat:"fillers", name:"Lena Fill 3", desc:"Плотный монофазный филлер для коррекции глубоких морщин и восполнения объёма. Скулы, подбородок, линия челюсти. Эффект 10–14 месяцев.",
+    price:10000, unit:"1 мл"},
+
+  // ===== Jalupro (Италия) =====
+  {id:"jalupro-classic", cat:"jalupro", name:"Jalupro Classic", desc:"Биоревитализант для омоложения возрастной кожи лица, шеи, декольте, рубцов постакне. Набор на 2 процедуры, Италия.",
+    price:37000, unit:"набор / 2 процедуры"},
+  {id:"jalupro-hmw", cat:"jalupro", name:"Jalupro HMW", desc:"Биоревитализант с высокомолекулярной гиалуроновой кислотой 1400 кДальтон. Набор рассчитан на 1 процедуру (2,5 мл).",
+    price:32000, unit:"набор / 1 процедура"},
+  {id:"jalupro-superhydro", cat:"jalupro", name:"Jalupro Super Hydro", desc:"Биоревитализант для омоложения, лифтинга лица и шеи и глубокого увлажнения. Кластер из 7 аминокислот, 3 биомиметических пептида, 2,5 мл.",
+    price:45000, unit:"набор / 1 процедура"},
+  {id:"jalupro-eye", cat:"jalupro", name:"Jalupro Young Eye", desc:"Омоложение области вокруг глаз: упругость, мелкие морщины, тёмные круги, лифтинг век. 7 аминокислот + 3 пептида.",
+    price:45000, unit:"набор / 1 процедура"},
+  {id:"jbio-light", cat:"jalupro", name:"Jalupro Biofiller Light", desc:"Инъекционный имплантат для заполнения мелких и средних впадин кожи, коррекции и объёма губ. 1,1 мл, 20 мг/мл.",
+    price:30000, unit:"1 шприц"},
+  {id:"jbio-medium", cat:"jalupro", name:"Jalupro Biofiller Medium", desc:"Имплантат для заполнения средних/глубоких впадин кожи и увеличения объёма губ. 1,1 мл, 23 мг/мл.",
+    price:30000, unit:"1 шприц"},
+  {id:"jbio-deep", cat:"jalupro", name:"Jalupro Biofiller Deep", desc:"Имплантат для заполнения глубоких впадин кожи, увеличения объёма и выделения скул. 1,1 мл, 26 мг/мл.",
+    price:30000, unit:"1 шприц"},
+  {id:"glowpeel", cat:"jalupro", name:"Jalupro Glow Peel", desc:"Пилинг на основе аминокислот и кислот (гликолевая, койевая и др.) для лечения акне, постакне и пигментации. Курс 3–5 процедур.",
+    price:20000, unit:"флакон 5 мл"},
+  {id:"recoverycream", cat:"jalupro", name:"Jalupro Recovery Cream", desc:"Восстанавливающий крем с алоэ вера, маслом ши и витамином Е. Успокаивает кожу после пилингов и лазерной терапии.",
+    price:20000, unit:"30 мл"},
+  {id:"jalupro-drink", cat:"jalupro", name:"Jalupro Drink", desc:"Напиток с аминокислотами для приёма внутрь: ломкость волос, фотостарение кожи, подготовка к процедурам. 30 саше.",
+    price:25000, unit:"30 саше / 14мл"},
+  {id:"facemask", cat:"jalupro", name:"Jalupro Face Mask", desc:"Увлажняющая биоцеллюлозная маска для лица с гиалуроновой кислотой и аминокислотами. Подходит для зрелой и сухой кожи.",
+    price:45000, unit:"упаковка 11 шт"},
+
+  // ===== Мезопрепараты и Липолитики =====
+  {id:"amino-ha", cat:"mesolipo", name:"Amino Systems HA", desc:"Биоревитализант-биорепарант на основе высокомолекулярной гиалуроновой кислоты и 16 аминокислот. Курс из 5 процедур каждые 7–14 дней. Испания.",
+    price:20000, unit:"1 флакон 5 мл"},
+  {id:"creo", cat:"mesolipo", name:"Creo Regenerate", desc:"Высокотехнологичный коллагеновый биостимулятор на основе рекомбинантного полипептида Neosilk. Курс 4–6 процедур. Италия.",
+    price:25000, unit:"1 флакон 5 мл"},
+  {id:"aquashine-br", cat:"mesolipo", name:"Aquashine BR (Brightening)", desc:"Корейский биоревитализант с осветляющим эффектом: пигментация, тон кожи, лифтинг и стимуляция коллагена. Курс 3–4 процедуры.",
+    price:18000, unit:"2 мл"},
+  {id:"aquashine-ptx", cat:"mesolipo", name:"Aquashine PTX", desc:"Биоревитализант с мягким ботулоподобным эффектом: расслабление мимических морщин, лифтинг и уплотнение кожи. Курс 3–5 процедур.",
+    price:19000, unit:"2 мл"},
+  {id:"demei", cat:"mesolipo", name:"Demei H140 Complex Booster", desc:"Скинбустер с полинуклеотидами (PN/PDRN) и комплексом из 40+ активных компонентов. Стимуляция коллагена, работа с постакне.",
+    price:10000, unit:"1 флакон из 10×3мл"},
+  {id:"richesse-eyes", cat:"mesolipo", name:"Richesse Eyes", desc:"Инъекционный биостимулятор для омоложения и восстановления кожи вокруг глаз на основе PDRN и гиалуроновой кислоты.",
+    price:15000, unit:"1 мл"},
+  {id:"rejuvenex", cat:"mesolipo", name:"Rejuvenex Hydro Essence", desc:"Увлажнение и омоложение 2 в 1 на основе c-PDRN и гиалуроната натрия. Интенсивное увлажнение, защита кожного барьера.",
+    price:22500, unit:"2,5мл × 6 шприцев"},
+  {id:"cyj", cat:"mesolipo", name:"Dr. CYJ Hair Filler", desc:"Инъекционный филлер-ревитализант для кожи головы от Caregen. Стимуляция фолликулов, снижение выпадения, рост волос.",
+    price:23000, unit:"1 мл"},
+  {id:"lipoone", cat:"mesolipo", name:"Lipo One Premium", desc:"Южнокорейский инъекционный липолитик прямого действия для коррекции локальных жировых отложений и борьбы с целлюлитом.",
+    price:30000, unit:"10мл×10"},
+  {id:"drlipov", cat:"mesolipo", name:"Dr. Lipo + V", desc:"Липолитик прямого действия для коррекции локальных жировых отложений в области лица: брыли, второй подбородок, скулы.",
+    price:30000, unit:"10фл. по 5мл"},
+  {id:"drlipo-body", cat:"mesolipo", name:"Dr. Lipo+ (тело)", desc:"Липолитик прямого действия для тела: живот, бёдра, ягодицы, руки. Курс 3–5 процедур с интервалом 14–21 день.",
+    price:30000, unit:"10фл. по 10мл"},
+  {id:"zenslim", cat:"mesolipo", name:"Richesse Zen Slim", desc:"Корейский непрямой липолитик (липолитический коктейль) для мягкого уменьшения жировых отложений и подтяжки кожи.",
+    price:30000, unit:"10мл×3"},
+  {id:"cinderella", cat:"mesolipo", name:"Капельница «Золушка» (Cinderella)", desc:"Инфузионная терапия для детоксикации, повышения энергии и улучшения качества кожи. Глутатион, альфа-липоевая кислота, витамин С.",
+    price:55000, unit:"упаковка"},
+
+  // ===== Коллагеностимуляторы =====
+  {id:"richesse-pla", cat:"stimulators", name:"Richesse PLA", desc:"Инъекционный биостимулятор на основе полимолочной кислоты (PLA) для восполнения объёма и стимуляции собственного коллагена. Эффект до 18–24 месяцев.",
+    price:60000, unit:"флакон 200 мг"},
+
+  // ===== Анестезия и расходники =====
+  {id:"lightdep", cat:"anesthesia", name:"Lightdep Pro", desc:"Специализированный гель-анестетик для наружного применения, уменьшает болевые ощущения во время косметологических процедур.",
+    price:22000, unit:"300 мл"},
+  {id:"cainecream", cat:"anesthesia", name:"Richesse Caine Cream 10,56%", desc:"Профессиональный корейский крем-анестетик на основе лидокаина. Глубина онемения 5–8 мм.",
+    price:20000, unit:"500 гр"},
+  {id:"syringes", cat:"anesthesia", name:"Инсулиновые шприцы (Корея)", desc:"Инсулиновые шприцы 0,5мл / 30G-8mm для мезотерапии и инъекционных процедур.",
+    price:1300, unit:"уп. 10 шт"},
+];
+
+function fmt(n){ return n.toLocaleString("ru-RU") + " тг"; }
+
+/* ====== WHATSAPP LINKS ====== */
+function waLink(text){
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+}
+document.getElementById("waHeaderBtn").href = waLink(WA_BASE_TEXT);
+document.getElementById("waHeroBtn").href = waLink(WA_BASE_TEXT);
+
+/* ====== RENDER TABS ====== */
+let activeCat = "all";
+const tabsEl = document.getElementById("tabs");
+CATEGORIES.forEach(c=>{
+  const b = document.createElement("button");
+  b.className = "tab-btn" + (c.id==="all" ? " active":"");
+  b.textContent = c.label;
+  b.dataset.cat = c.id;
+  b.addEventListener("click", ()=>{
+    activeCat = c.id;
+    document.querySelectorAll(".tab-btn").forEach(p=>p.classList.remove("active"));
+    b.classList.add("active");
+    renderGrid();
+  });
+  tabsEl.appendChild(b);
+});
+
+/* ====== RENDER GRID ====== */
+const gridEl = document.getElementById("grid");
+function categoryLabel(id){ return CATEGORIES.find(c=>c.id===id)?.label || ""; }
+
+function renderGrid(){
+  gridEl.innerHTML = "";
+  const list = PRODUCTS.filter(p => activeCat==="all" || p.cat===activeCat);
+  list.forEach((p, idx)=>{
+    const card = document.createElement("div");
+    card.className = "card";
+    card.style.animationDelay = (idx % 9) * 0.05 + "s";
+
+    const hasVariants = !!p.variants;
+    const variantOptions = hasVariants ? p.variants.map((v,i)=>`<option value="${i}">${v.label} — ${fmt(v.price)}</option>`).join("") : "";
+
+    card.innerHTML = `
+      <div class="card-media"><img src="${p.id}.jpg" alt="${p.name}" loading="lazy"></div>
+      <div class="card-body">
+        <span class="eyebrow cat-tag">${categoryLabel(p.cat)}</span>
+        <h3>${p.name}</h3>
+        <p class="desc">${p.desc}</p>
+        ${hasVariants ? `<select class="variant-select">${variantOptions}</select>` : `<div class="meta">${p.unit||""}</div>`}
+        <div class="price-row">
+          <div class="price" data-price>${fmt(hasVariants ? p.variants[0].price : p.price)}</div>
+          <button class="order-btn">Заказать в 1 клик</button>
+        </div>
+      </div>
+    `;
+
+    const priceEl = card.querySelector("[data-price]");
+    const selectEl = card.querySelector(".variant-select");
+    if(selectEl){
+      selectEl.addEventListener("change", ()=>{
+        priceEl.textContent = fmt(p.variants[selectEl.value].price);
+      });
+    }
+
+    card.querySelector(".order-btn").addEventListener("click", ()=>{
+      const variantIdx = selectEl ? Number(selectEl.value) : null;
+      const variantLabel = variantIdx !== null ? p.variants[variantIdx].label : (p.unit || "");
+      const price = variantIdx !== null ? p.variants[variantIdx].price : p.price;
+      openOrderModal(p, variantLabel, price);
+    });
+
+    gridEl.appendChild(card);
+  });
+}
+renderGrid();
+
+/* ====== ORDER MODAL (Block 4) ====== */
+const modalOverlay = document.getElementById("modalOverlay");
+const modalProductName = document.getElementById("modalProductName");
+const modalProductPrice = document.getElementById("modalProductPrice");
+const orderForm = document.getElementById("orderForm");
+const orderName = document.getElementById("orderName");
+const orderPhone = document.getElementById("orderPhone");
+
+let currentOrder = null;
+
+function openOrderModal(product, variantLabel, price){
+  currentOrder = {
+    name: product.name + (variantLabel ? " ("+variantLabel+")" : ""),
+    price: price
+  };
+  modalProductName.textContent = currentOrder.name;
+  modalProductPrice.textContent = fmt(price);
+  modalOverlay.classList.add("show");
+  document.body.style.overflow = "hidden";
+  setTimeout(()=>orderName.focus(), 200);
+}
+function closeOrderModal(){
+  modalOverlay.classList.remove("show");
+  document.body.style.overflow = "";
+}
+document.getElementById("modalClose").addEventListener("click", closeOrderModal);
+modalOverlay.addEventListener("click", (e)=>{ if(e.target === modalOverlay) closeOrderModal(); });
+
+orderForm.addEventListener("submit", (e)=>{
+  e.preventDefault();
+  if(!currentOrder) return;
+  const name = orderName.value.trim();
+  const phone = orderPhone.value.trim();
+  const msg = `Здравствуйте! Меня зовут ${name}, тел: ${phone}. Хочу заказать препарат ${currentOrder.name} за ${fmt(currentOrder.price)}.`;
+  window.open(waLink(msg), "_blank");
+  closeOrderModal();
+  orderForm.reset();
+  showToast("Заявка отправлена");
+});
+
+/* ====== TOAST ====== */
+let toastTimer;
+function showToast(text){
+  const t = document.getElementById("toast");
+  t.textContent = text;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove("show"), 2200);
+}
+</script>
+</body>
+</html>
